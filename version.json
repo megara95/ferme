@@ -1,6 +1,6 @@
 {
-  "version": "1.23.0",
+  "version": "1.24.0",
   "url": "https://github.com/megara95/ferme/releases/latest",
-  "notes": "Mode raid : à l'entrée de la tour ou de la mine, choisis Solo ou Raid. En raid, 3 bots (tank, soigneur, dégâts) t'accompagnent, les monstres ont bien plus de vie et le butin est meilleur. Les étages de la tour sont maintenant faits de salles et de couloirs, avec 1 ou 2 roches à miner. Nouvel hôtel des ventes près du forgeron : vends ton équipement et tes composants, ou achète ce que tes métiers ne te donnent pas (les cours bougent chaque jour). Le menu pause propose « Charger la partie ». À plusieurs, un joueur ne peut plus frapper un monstre trop vite. La mise à jour vérifie maintenant le fichier téléchargé.",
-  "sha256": "0dda2b5da2c404fd125f9b44dba6938a4aed53996e73e93d305253703e792a73"
+  "notes": "Banque personnelle : un banquier près de l'hôtel des ventes garde tes objets, avec 4 emplacements de sacs à acheter. Quand tu portes un autre sac, tout ton espace est fusionné en une seule grille. Raid : les bots portent les habits et l'arme de leur classe, ont les mêmes animations que toi, tirent de moins loin et attendent que le gardien soit au contact avant de frapper. Un compteur de dégâts (DPS) du groupe s'affiche en raid (à couper dans les options) et chaque membre a son portrait. Les boss ne donnent plus de pièces d'équipement qui ne vont pas à ta classe. Les routes et les chemins sont dégagés des arbres.",
+  "sha256": "5bcfb3714ed925bf5433ec28dbc9bdc85f0870dc2c333dc38a1664dedc2cba7b"
 }
