@@ -1,6 +1,6 @@
 {
-  "version": "1.25.0",
+  "version": "1.26.0",
   "url": "https://github.com/megara95/ferme/releases/latest",
-  "notes": "De vraies images peintes pour tous les objets du sac (147) et pour les sorts et talents du gardien, du prêtre et du druide. Ton personnage porte les habits de sa classe (acier pour le guerrier et le gardien), avec des tenues de novice pour le guerrier et le mage. « En combat » s'affiche sous ta barre de mana. En raid, les bots ne courent plus contre un mur. À plusieurs, les objets rares rangés dans un coffre partagé gardent leur rareté, et plus d'objet en double ou perdu si on quitte coffre ouvert.",
-  "sha256": "55dd57755662d1f851bcc172c892d5b5f6b23a857027fca89d5e93d2b1a30293"
+  "notes": "Le guerrier et le gardien portent de vraies armures visibles (paliers 1 à 3, homme et femme) avec casque, ceinture, cape et épaulières séparées du plastron. Nouvelle boule de feu animée avec explosion. En raid, les bots ressemblent aux joueurs : mêmes sorts, vraies flèches, lumière verte des soins, et ils n'attaquent plus le mannequin. Les Landes sont beaucoup plus fluides. Nouveaux codes du maître : /saison et /equipement.",
+  "sha256": "85440445f44276ece16ec6ff0ae37b0107447e73a5afa0b338fa9c725c658484"
 }
