@@ -1,6 +1,6 @@
 {
-  "version": "1.26.0",
+  "version": "1.27.0",
   "url": "https://github.com/megara95/ferme/releases/latest",
-  "notes": "Le guerrier et le gardien portent de vraies armures visibles (paliers 1 à 3, homme et femme) avec casque, ceinture, cape et épaulières séparées du plastron. Nouvelle boule de feu animée avec explosion. En raid, les bots ressemblent aux joueurs : mêmes sorts, vraies flèches, lumière verte des soins, et ils n'attaquent plus le mannequin. Les Landes sont beaucoup plus fluides. Nouveaux codes du maître : /saison et /equipement.",
-  "sha256": "85440445f44276ece16ec6ff0ae37b0107447e73a5afa0b338fa9c725c658484"
+  "notes": "Le toit de la caserne du château est recentré. Peu de nouveautés visibles cette fois : cette version prépare surtout la suite (une carte de test avec de nouveaux outils de terrain, de ciel, d'arbres et d'herbe, pas encore ouverte aux joueurs).",
+  "sha256": "25844b478d5031ce3c49ebfe4c27f6ed6aed4b9c6f469e43699be2eb5b4ac702"
 }
